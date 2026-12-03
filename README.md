@@ -16,11 +16,9 @@ Repository lưu trữ tài liệu phân tích phạm vi, checklist kỹ thuật 
 | 4 | Vũ Hải Đường | 2451160766 | |
 | 5 | Trần Công Hoan | 2451160779 | |
 
-## 2. Cấu trúc tài liệu nộp bài
-- [`CHECKLIST.md`](./CHECKLIST.md): Bản tổng hợp mục tiêu cốt lõi, checklist 3 trụ cột (Công nghệ – API – UI) và bảng chốt phạm vi **MoSCoW v1.0**.
-- [`docs/de-cuong-mau.md`](./docs/de-cuong-mau.md): Bản tóm tắt đề cương ĐATN gốc dùng làm đầu vào đối chiếu.
-
-## 3. Công nghệ lõi dự kiến
-- **Frontend:** Dart / Flutter (hướng tới Flutter Web responsive đa thiết bị)
-- **Backend:** PHP (RESTful API)
-- **Cơ sở dữ liệu:** MySQL / MariaDB (quản trị qua phpMyAdmin)
+Cấu trúc tài liệu (theo từng mục Checklist)
+STT	Mục Checklist	Tên file	Nội dung chính
+01	Chọn đề tài & Xác định phạm vi	docs/01-project-scope.md	Bối cảnh, mục tiêu, đối tượng sử dụng, In-Scope, Out-of-Scope, giả định & ràng buộc.
+02	Liệt kê các hạng mục / yêu cầu	docs/02-work-items-requirements.md	Danh sách 20 hạng mục công việc & yêu cầu chi tiết (REQ-01 đến REQ-20).
+03	Phân loại theo MoSCoW	docs/03-moscow-prioritization.md	Phân loại chi tiết 20 hạng mục vào Must / Should / Could / Won't have kèm lý do và bảng tổng hợp.
+All	Bản gộp hoàn chỉnh để nộp bài	docs/full-submission.md	Tổng hợp đầy đủ cả 3 mục trong 1 file duy nhất (tiện copy hoặc xuất PDF/DOCX nộp lên hệ thống).
