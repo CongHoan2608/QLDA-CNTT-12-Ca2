@@ -21,4 +21,3 @@ STT	Mục Checklist	Tên file	Nội dung chính
 01	Chọn đề tài & Xác định phạm vi	docs/01-project-scope.md	Bối cảnh, mục tiêu, đối tượng sử dụng, In-Scope, Out-of-Scope, giả định & ràng buộc.
 02	Liệt kê các hạng mục / yêu cầu	docs/02-work-items-requirements.md	Danh sách 20 hạng mục công việc & yêu cầu chi tiết (REQ-01 đến REQ-20).
 03	Phân loại theo MoSCoW	docs/03-moscow-prioritization.md	Phân loại chi tiết 20 hạng mục vào Must / Should / Could / Won't have kèm lý do và bảng tổng hợp.
-All	Bản gộp hoàn chỉnh để nộp bài	docs/full-submission.md	Tổng hợp đầy đủ cả 3 mục trong 1 file duy nhất (tiện copy hoặc xuất PDF/DOCX nộp lên hệ thống).
